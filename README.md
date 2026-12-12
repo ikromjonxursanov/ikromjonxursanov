@@ -11,8 +11,8 @@ I design and build REST APIs and backend systems with clean, maintainable code.
 
 ## 🏢 Work Experience
 
-- **UZINFOCOM LLC** — Intern / Junior Developer (2025-2026)  
-  Contributed to backend development, API design, and database management.
+- **MCargo** — Python Backend Developer (2026–Present)  
+Contributing to backend development, REST API development, and database management using Python, Django, Django REST Framework, and PostgreSQL.
 
 ---
 
