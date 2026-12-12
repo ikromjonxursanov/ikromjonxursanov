@@ -1,57 +1,32 @@
-# 📈 GitHub Contributions
+# Hi, I'm Ikromjon Khursanov 👋
 
-![Ikromjon's GitHub contributions](https://ghchart.rshah.org/ikromjonxursanov)
+**Python Backend Developer**
 
-# Hi 👋 I'm Ikromjon Khursanov
+I build backend applications and REST APIs using Python, Django, and Django REST Framework.
 
-💻 Backend Developer | Python / Django / Django REST Framework / PostgreSQL / Docker / Nginx
-I design and build REST APIs and backend systems with clean, maintainable code.
+### 🛠 Tech Stack
 
----
+Python · Django · Django REST Framework · PostgreSQL · Docker · Git · Linux · Nginx
 
-## 🏢 Work Experience
+### 💼 Experience
 
-- **MCargo** — Python Backend Developer (2026–Present)  
-Contributing to backend development, REST API development, and database management using Python, Django, Django REST Framework, and PostgreSQL.
+**mCargo — Python Backend Developer**  
+`2026 – Present`
 
----
+Working on backend development, REST APIs, and database integration.
 
-## 🎓 Learning Journey
+### 🚀 Projects
 
-- Self-taught Backend Developer through [Mohir Dev](https://mohirdev.uz)  
-- Built multiple projects in 2026: FastFood Delivery API, Blog API, Ecommerce API  
-- Continuous learning in Python, Django, DRF, PostgreSQL, Git, Docker, HTML, CSS  
+- [FastFood Delivery API](https://github.com/ikromjonxursanov/Fastfood-delivery-platform-REST-API-project) — Food delivery backend with JWT authentication and role-based permissions.
+- Blog API — Blog platform backend with CRUD operations and authentication.
+- Ecommerce API — E-commerce backend with product and order management.
 
----
+### 📚 Currently Learning
 
-## 🚀 Tech Stack
+Advanced Python · Django REST Framework · PostgreSQL · Docker
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,django,postgres,git,docker,html,
-</p>
+### 📫 Contact
 
----
-
-## 📂 Featured Projects
-
-- [FastFood Delivery API](https://github.com/ikromjonxursanov/Fastfood-delivery-platform-REST-API-project) — Full REST API for food delivery system with role-based permissions and JWT authentication.  
-- [Blog API](https://github.com/ikromjonxursanov/YOUR_BLOG_REPO) — Backend API for a blog platform with CRUD operations and user authentication.  
-- [Ecommerce API](https://github.com/ikromjonxursanov/YOUR_ECOMMERCE_REPO) — REST API for online store with product management, orders, and user accounts.
-
----
-
-
-## 🔥 GitHub Streak
-![GitHub Streak](https://streak-stats.demolab.com/?user=ikromjonxursanov&theme=tokyonight)
-
----
-
-## 📫 Contact
-
-- GitHub: https://github.com/ikromjonxursanov  
-- Email: ikromjonxursanov2@gmail.com  
-- LinkedIn: https://www.linkedin.com/in/ikromjon-xursanov-5a5530356/
-
----
-
-⭐️ Always building, always learning...
+- [GitHub](https://github.com/ikromjonxursanov)
+- [LinkedIn](https://www.linkedin.com/in/ikromjon-xursanov-5a5530356/)
+- Email: ikromjonxursanov2@gmail.com
