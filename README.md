@@ -3,6 +3,14 @@
 Backend developer from Tashkent, Uzbekistan. I build Django and DRF services —
 REST APIs, Telegram bots and the PostgreSQL schemas behind them. Currently at MCargo.
 
+### Experience
+
+**MCargo** — Python Backend Developer · `2026 – Present`
+Backend development, REST API design and database work with Django, DRF and PostgreSQL.
+
+**UZINFOCOM LLC** — Intern / Junior Developer · `2025 – 2026`
+Contributed to backend development, API design and database management.
+
 ### Projects
 
 **[FastFood Delivery API](https://github.com/ikromjonxursanov/Fastfood-delivery-platform-REST-API-project)**
@@ -28,4 +36,4 @@ Python · Django · Django REST Framework · PostgreSQL · Celery · Redis · ai
 
 ### Contact
 
-xursanovikromjon2@gmail.com
+xursanovikromjon2@gmail.com · [LinkedIn](https://www.linkedin.com/in/ikromjon-xursanov-5a5530356/)
