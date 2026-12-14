@@ -8,8 +8,8 @@ REST APIs, Telegram bots and the PostgreSQL schemas behind them. Currently at MC
 **MCargo** — Python Backend Developer · `2026 – Present`
 Backend development, REST API design and database work with Django, DRF and PostgreSQL.
 
-**UZINFOCOM LLC** — Intern / Junior Developer · `2025 – 2026`
-Contributed to backend development, API design and database management.
+**UZINFOCOM LLC** — Backend Developer Intern · `Jan 2026 – Sep 2026`
+Internship focused on Python, Django and DRF. Built my portfolio projects there — FastFood Delivery API, a Django blog and Officebadal.
 
 ### Projects
 
@@ -36,4 +36,4 @@ Python · Django · Django REST Framework · PostgreSQL · Celery · Redis · ai
 
 ### Contact
 
-xursanovikromjon2@gmail.com · [LinkedIn](https://www.linkedin.com/in/ikromjon-xursanov-5a5530356/)
+xursanovikromjon2@gmail.com · [LinkedIn](https://www.linkedin.com/in/ikromjon-xursanov/)
