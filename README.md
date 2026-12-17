@@ -1,4 +1,4 @@
-## Ikromjon Xursanov
+## Ikromjon Khursanov
 
 Backend developer from Tashkent, Uzbekistan. I build Django and DRF services —
 REST APIs, Telegram bots and the PostgreSQL schemas behind them. Currently at MCargo.
